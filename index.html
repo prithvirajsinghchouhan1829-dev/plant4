@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Codiaeum Variegation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: rgb(11, 11, 60);
+      color: white;
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+    }
+
+    /* Navigation Bar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 20px;
+      background-color: rgba(126, 17, 251, 0.812);
+      flex-wrap: wrap;
+    }
+
+    nav .left {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      list-style: none;
+    }
+
+    nav ul li {
+      margin: 0 10px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 1rem;
+    }
+
+    /* First Section */
+    .firstsection {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      flex-wrap: wrap;
+      margin: 50px auto;
+      padding: 20px;
+      max-width: 1200px;
+    }
+
+    .leftsection {
+      font-size: 2rem;
+      flex: 1 1 350px;
+      padding: 20px;
+    }
+
+    .rightsection {
+      flex: 1 1 350px;
+      text-align: center;
+    }
+
+    .rightsection img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 10px;
+    }
+
+    .purple {
+      color: rgb(242, 162, 59);
+    }
+
+    #about {
+      font-size: 1rem;
+      margin-top: 15px;
+    }
+
+    .keyfont {
+      font-size: 1.5rem;
+      font-weight: bold;
+      display: block;
+      margin: 20px 0 10px 0;
+    }
+
+    .wiki {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 18px;
+      background: linear-gradient(45deg, #ff6a00, #ee0979);
+      color: white;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .wiki:hover {
+      background: linear-gradient(45deg, #ee0979, #ff6a00);
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+    }
+
+    #element {
+      color: yellow;
+    }
+
+    #key {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    #about p {
+      margin-bottom: 8px;
+    }
+
+    #key p {
+      margin-bottom: 12px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav ul {
+        margin-top: 10px;
+      }
+
+      .firstsection {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .leftsection {
+        font-size: 1.6rem;
+        margin: 10px 0;
+      }
+
+      #about {
+        font-size: 0.9rem;
+      }
+
+      .keyfont {
+        font-size: 1.2rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      nav .left {
+        font-size: 1.2rem;
+      }
+
+      nav ul li a {
+        font-size: 0.9rem;
+      }
+
+      .leftsection {
+        font-size: 1.2rem;
+      }
+
+      .rightsection img {
+        max-width: 90%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <div class="left">Heptapleurum Arboricola</div>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#key">Features</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Heptapleurum_arboricola" target="_blank">More</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="firstsection">
+      <div class="leftsection">
+        <span class="purple">Heptapleurum Arboricola</span>
+        <div>Also Known as</div>
+        <span id="element"></span>
+        <div id="about">
+          <p><b>Scientific Name:</b> Heptapleurum Arboricola</p>
+          <p><b>Common Name:</b> Dwarf Umbrella Tree</p>
+          <p><b>Family:</b> Araliaceae </p>
+          <p><b>Type:</b> Tropical Evergreen Shrub</p>
+          <p><b>Origin:</b> Taiwan and Hainan, China.</p>
+        </div>
+      </div>
+      <div class="rightsection">
+        <img
+          src="https://image2url.com/images/1755768453816-708c5c77-7458-4938-a1f3-c9929ea1c132.jpg"
+          alt="style">
+      </div>
+    </section>
+
+    <section id="key">
+      <b class="keyfont">Key Features</b>
+      <p>
+        <b>🌿 Leaves:</b> Palmately compound with 7–9 glossy, leathery leaflets. Usually dark green, sometimes variegated with yellow or cream.<br>
+        <b>📏 Height:</b>Grows 3–6 feet indoors; can reach up to 8–10 feet outdoors in tropical climates.<br>
+        <b>☀ Light Requirement:</b> Thrives in bright, indirect sunlight. Tolerates some direct morning or late afternoon sun.<br>
+        <b>💧 Watering:</b> Water moderately; let the top 1–2 inches of soil dry out between watering. Avoid waterlogging.<br>
+        <b>🌱 Soil:</b> Well-draining potting mix, ideally with peat moss, perlite, and compost.<br>
+        <b>🌡 Temperature:</b> Prefers 18°C to 30°C; avoid temperatures below 12°C. Sensitive to drafts and sudden chills.<br>
+        <b>💦 Humidity:</b> Likes moderate to high humidity. Occasional misting or a pebble tray helps indoors.<br>
+      </p>
+
+      <b class="keyfont">🌱 Care Tips</b>
+      <p>
+       ✔ Rotate the pot every 2–3 weeks so all sides get equal light and the plant grows evenly. <br>
+✔ Pinch back new shoots to encourage a fuller, bushier shape. <br>
+✔ Repot every 2–3 years in fresh soil to refresh nutrients and support growth. <br>
+✔ Use room-temperature water to avoid shocking the roots. <br>
+
+❌ Do not over-fertilize; too much feed can burn the roots. <br>
+❌ Avoid placing near AC vents or heaters; sudden drafts can stress the plant. <br>
+❌ Never let the plant sit in standing water; root rot develops quickly. <br>
+<p><br></p>
+✨ Extra Tip: Prune regularly to keep the plant bushy, otherwise it may grow tall and leggy. <br>
+      </p>
+
+      <a class="wiki" href="https://en.wikipedia.org/wiki/Heptapleurum_arboricola" target="_blank">View More</a>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script>
+    var typed = new Typed('#element', {
+      strings: [' Dwarf Umbrella Tree', 'ड्वार्फ अम्ब्रेला ट्री'],
+      typeSpeed: 50,
+      backSpeed: 40,
+      loop: true
+    });
+  </script>
+
+</body>
+</html>
